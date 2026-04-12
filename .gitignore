@@ -39,3 +39,10 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Python / ML agent
+__pycache__/
+*.pyc
+.venv/
+ml_agent/artifacts/
+
